@@ -32,6 +32,8 @@ Ukončete hru. Pokud byly následující součásti přidány tímto modem, odst
 
 Překlad byl ověřen pro sestavení 141370 na PC Game Passu. Kompatibilita se Steamem, konzolemi nebo novějšími sestaveními nebyla ověřena. Při hlášení chyby uveďte verzi hry, kde se text objevil a pokud možno přiložte snímek obrazovky. [Nahlásit chybu](https://github.com/AidenShaw2020/subnautica-2-cestina/issues/new)
 
+Pokud hra při spuštění hlásí `Failed to open descriptor file …/Subnautica2.uproject`, spusťte ji nejprve z aplikace Xbox nebo ze Steamu podle toho, kde je nainstalovaná. Kvůli testu dočasně přesuňte mimo herní složku jen soubory přidané českými mody. Pokud se chyba opakuje i bez modů, použijte ověření souborů hry v příslušném klientu. Před instalací češtiny se ujistěte, že se čistá hra spustí a že máte podporované sestavení.
+
 ## Licence
 
 Jde o neoficiální fanouškovský projekt. Instalační skript používá licenci MIT. Práva k původním herním textům, názvům a obsahu náleží jejich držitelům. [Licenční informace](LICENSE.md)
