@@ -9,16 +9,20 @@ $ErrorActionPreference = 'Stop'
 $game = (Resolve-Path -LiteralPath $CestaHry).Path
 $repakExe = (Resolve-Path -LiteralPath $Repak).Path
 $gameContent = Join-Path $game 'Subnautica2\Content'
-$basePak = Join-Path $gameContent 'Paks\Subnautica2-WinGDK.pak'
 $payload = Join-Path $PSScriptRoot 'payload\Game.locres'
 $buildNumber = 141370
 $version = Get-Content -Raw -LiteralPath (Join-Path $game 'version.json') | ConvertFrom-Json
 if ($version.changelist -ne $buildNumber) {
     throw "Tento překlad vyžaduje sestavení $buildNumber. Nainstalováno je $($version.changelist)."
 }
-if (!(Test-Path -LiteralPath $basePak -PathType Leaf)) {
-    throw 'Chybí Subnautica2-WinGDK.pak. Vyberte složku PC verze pro Xbox / PC Game Pass.'
+$archives = @(
+    Join-Path $gameContent 'Paks\Subnautica2-WinGDK.pak'
+    Join-Path $gameContent 'Paks\Subnautica2-Windows.pak'
+) | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf }
+if (@($archives).Count -ne 1) {
+    throw 'Nelze jednoznačně najít původní archiv hry. Vyberte čistou instalaci Steamu nebo Xbox / PC Game Pass.'
 }
+$basePak = @($archives)[0]
 if (Get-Process | Where-Object ProcessName -like '*Subnautica2*') {
     throw 'Před instalací ukončete hru.'
 }
