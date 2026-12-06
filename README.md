@@ -1,0 +1,37 @@
+# Čeština pro Subnauticu 2
+
+Bezplatný fanouškovský překlad rozhraní, dialogů a databanky pro **Windows, Xbox / PC Game Pass, sestavení 141370**. Čeština se ve hře vybírá jako samostatný jazyk. Překlad vychází z anglického originálu a navazuje na zavedené české názvosloví ze Subnauticy a Below Zero.
+
+**[Stáhnout češtinu pro sestavení 141370](https://github.com/AidenShaw2020/subnautica-2-cestina/releases/tag/v141370.1)**
+
+## Instalace
+
+1. Ukončete hru a rozbalte **Subnautica2-Cestina-141370.zip** ze sekce **Assets** u vydání. V ZIPu je i návod INSTALACE.txt.
+2. Stáhněte a rozbalte [repak 0.2.3 pro Windows x64](https://github.com/trumank/repak/releases/tag/v0.2.3). Při prvním čtení herního archivu může repak potřebovat připojení k internetu, aby si stáhl dekodér Oodle.
+3. V aplikaci Xbox otevřete umístění souborů hry. Najděte složku obsahující Subnautica2.exe, version.json a podsložku Subnautica2. V PowerShellu otevřete rozbalenou složku češtiny a spusťte instalátor s vlastními cestami.
+
+   ~~~powershell
+   powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Instalace.ps1 -CestaHry 'D:\XboxGames\Subnautica 2\Content' -Repak 'D:\Nastroje\repak.exe'
+   ~~~
+
+4. Spusťte hru. V nabídce **Nastavení → Jazyk** vyberte **Čeština** a stiskněte **Použít**.
+
+Instalátor čte jazyková data ze stávající instalace a přidá tři součásti modu. Pokud narazí na existující součást lokalizace, ohlásí její cestu a skončí před přepsáním.
+
+Pokud Windows označí instalační skript jako stažený z internetu, můžete po kontrole skriptu použít volbu **Odblokovat** ve vlastnostech souboru Instalace.ps1.
+
+## Odinstalace
+
+Ukončete hru. Pokud byly následující součásti přidány tímto modem, odstraňte je ze složky se souborem Subnautica2.exe.
+
+- `Subnautica2/Content/Paks/Subnautica2-Cestina_99_P.pak`
+- `Subnautica2/Content/Localization/Game/cs`
+- `Subnautica2/Content/Internationalization`
+
+## Kompatibilita a hlášení chyb
+
+Překlad byl ověřen pro sestavení 141370 na PC Game Passu. Kompatibilita se Steamem, konzolemi nebo novějšími sestaveními nebyla ověřena. Při hlášení chyby uveďte verzi hry, kde se text objevil a pokud možno přiložte snímek obrazovky. [Nahlásit chybu](https://github.com/AidenShaw2020/subnautica-2-cestina/issues/new)
+
+## Licence
+
+Jde o neoficiální fanouškovský projekt. Instalační skript používá licenci MIT. Práva k původním herním textům, názvům a obsahu náleží jejich držitelům. [Licenční informace](LICENSE.md)

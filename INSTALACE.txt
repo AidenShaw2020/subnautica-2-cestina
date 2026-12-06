@@ -1,0 +1,23 @@
+﻿ČEŠTINA PRO SUBNAUTICU 2
+Windows, Xbox / PC Game Pass, sestavení 141370
+
+1. Ukončete hru. Rozbalte celý ZIP do jedné složky.
+2. Rozbalte repak 0.2.3 pro Windows x64 z tohoto vydání:
+   https://github.com/trumank/repak/releases/tag/v0.2.3
+3. V aplikaci Xbox najděte složku hry obsahující Subnautica2.exe,
+   version.json a podsložku Subnautica2. Může to být například
+   D:\XboxGames\Subnautica 2\Content.
+4. Otevřete PowerShell ve složce s rozbalenou češtinou a spusťte příkaz.
+   Obě ukázkové cesty nahraďte svými:
+
+   powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Instalace.ps1 -CestaHry 'D:\XboxGames\Subnautica 2\Content' -Repak 'D:\Nastroje\repak.exe'
+
+   Při prvním spuštění může repak potřebovat internet ke stažení dekodéru.
+   Pokud instalátor ohlásí existující součást jiného nebo staršího modu,
+   nejprve ji odeberte podle návodu k danému vydání.
+   Pokud Windows blokuje stažený skript, můžete ho po kontrole odblokovat
+   ve vlastnostech souboru Instalace.ps1.
+5. Ve hře otevřete Nastavení > Jazyk, vyberte Čeština a stiskněte Použít.
+
+Další informace a odinstalace:
+https://github.com/AidenShaw2020/subnautica-2-cestina
